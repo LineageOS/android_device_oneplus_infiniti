@@ -63,6 +63,7 @@ PRODUCT_COPY_FILES += $(foreach f,$(REGIONAL_PROP_FILES), \
 
 # Sensors
 $(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_FUSIONLIGHT,true)
+$(call soong_config_set_bool,OPLUS_SENSORS,ENABLE_ENABLE_PEDOMETERMINUTE,true)
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
